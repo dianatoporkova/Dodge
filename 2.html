@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DODGE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+            background: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a0a0a;
+            color: #fff;
+            padding: 1.2rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #e6242a, #ff8c00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-links a:hover {
+            border-bottom-color: #e6242a;
+            color: #e6242a;
+        }
+
+        .nav-links a.active {
+            border-bottom-color: #e6242a;
+            color: #e6242a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 2rem 3rem;
+        }
+
+        .model-detail {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .model-detail h2 {
+            font-size: 2.3rem;
+            color: #e6242a;
+            margin-bottom: 1rem;
+        }
+
+        .model-detail img {
+            max-width: 100%;
+            border-radius: 24px;
+            margin: 1.5rem 0;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        }
+
+        .specs {
+            background: #f1f1f1;
+            padding: 1.2rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+        }
+
+        .specs ul {
+            margin-left: 1.5rem;
+        }
+
+        .specs li {
+            margin: 0.5rem 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            background: #333;
+            color: white;
+            padding: 0.6rem 1.4rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .back-link:hover {
+            background: #e6242a;
+        }
+
+        footer {
+            text-align: center;
+            background: #0a0a0a;
+            color: #aaa;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 680px) {
+            .nav-links { gap: 1rem; }
+            .container { padding: 1rem; }
+        }
+        .nav-links a.active {
+            border-bottom-color: #e6242a;
+            color: #e6242a;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">DODGE //</div>
+        <div class="nav-links">
+            <a href="dodge.html" class="nav-link">Главная</a>
+            <a href="2.html" class="nav-link">Charger</a>
+            <a href="3.html" class="nav-link">Challenger</a>
+            <a href="4.html" class="nav-link">Durango</a>
+            <a href="5.html" class="nav-link">Hornet</a>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="model-detail">
+        <h2>Dodge Charger</h2>
+        <img src="charger.jpeg" alt="Dodge Charger" style="width:100%; max-width:700px; margin:0 auto; display:block;">
+        
+        <p>Dodge Charger представляет собой полноразмерный седан, который сочетает в себе практичность повседневного автомобиля и динамические характеристики спортивной модели. Современное поколение Charger (платформа LD) предлагает покупателям широкий выбор силовых агрегатов, включая рядный шестицилиндровый двигатель Pentastar объёмом 3.6 литра и V-образные восьмицилиндровые моторы HEMI объёмом 5.7 и 6.4 литра.</p>
+        
+        <div class="specs">
+            <h3>Технические характеристики (Charger SRT Hellcat Widebody)</h3>
+            <ul>
+                <li>Двигатель: 6.2-литровый V8 HEMI с механическим нагнетателем</li>
+                <li>Мощность: 717 лошадиных сил при 6000 об/мин</li>
+                <li>Крутящий момент: 889 Н·м при 4500 об/мин</li>
+                <li>Трансмиссия: 8-ступенчатая автоматическая TorqueFlite</li>
+                <li>Привод: полный (в версиях GT) или задний</li>
+                <li>Разгон 0-100 км/ч: 3.6 секунды</li>
+                <li>Максимальная скорость: 315 км/ч</li>
+            </ul>
+        </div>
+
+        <p>Модель Charger отличается агрессивным дизайном с широкими колёсными арками, массивной решёткой радиатора и современными светодиодными оптическими элементами. В салоне используются высококачественные отделочные материалы, мультимедийная система Uconnect с диагональю 8.4 дюйма и комплекс систем активной безопасности. Charger является одним из немногих седанов на рынке, предлагающих динамику на уровне спортивных купе при сохранении вместительности и комфорта для четырёх пассажиров.</p>
+
+        <a href="dodge.html" class="back-link">← Вернуться на главную страницу</a>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Dodge</p>
+</footer>
+
+<script>
+    var currentPage = window.location.pathname.split('/').pop();
+
+    if (currentPage === '') {
+        currentPage = 'dodge.html';
+    }
+
+    var links = document.querySelectorAll('.nav-link');
+
+    for (var i = 0; i < links.length; i++) {
+        var link = links[i];
+        var href = link.getAttribute('href');
+
+        if (href === currentPage) {
+            link.classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>

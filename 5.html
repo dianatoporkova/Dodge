@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DODGE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+            background: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a0a0a;
+            color: #fff;
+            padding: 1.2rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #e6242a, #ff8c00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            padding: 0.4rem 0;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-links a:hover {
+            border-bottom-color: #e6242a;
+            color: #e6242a;
+        }
+
+        .nav-links a.active {
+            border-bottom-color: #e6242a;
+            color: #e6242a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 2rem 3rem;
+        }
+
+        .model-detail {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .model-detail h2 {
+            font-size: 2.3rem;
+            color: #e6242a;
+            margin-bottom: 1rem;
+        }
+
+        .model-detail img {
+            max-width: 100%;
+            border-radius: 24px;
+            margin: 1.5rem 0;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        }
+
+        .specs {
+            background: #f1f1f1;
+            padding: 1.2rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+        }
+
+        .specs ul {
+            margin-left: 1.5rem;
+        }
+
+        .specs li {
+            margin: 0.5rem 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            background: #333;
+            color: white;
+            padding: 0.6rem 1.4rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .back-link:hover {
+            background: #e6242a;
+        }
+
+        footer {
+            text-align: center;
+            background: #0a0a0a;
+            color: #aaa;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 680px) {
+            .nav-links { gap: 1rem; }
+            .container { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">DODGE //</div>
+        <div class="nav-links">
+            <a href="dodge.html" class="nav-link">Главная</a>
+            <a href="2.html" class="nav-link">Charger</a>
+            <a href="3.html" class="nav-link">Challenger</a>
+            <a href="4.html" class="nav-link">Durango</a>
+            <a href="5.html" class="nav-link">Hornet</a>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="model-detail">
+        <h2>Dodge Hornet</h2>
+        <img src="hornet.jpeg" alt="Dodge Hornet" style="width:100%; max-width:700px; margin:0 auto; display:block;">
+        
+        <p>Dodge Hornet представляет собой компактный кроссовер, разработанный на платформе Alfa Romeo Tonale. Модель дебютировала в 2023 году и стала первым гибридным автомобилем в линейке Dodge. Hornet предлагается в двух модификациях: GT с 2.0-литровым турбодвигателем и R/T с подключаемой гибридной силовой установкой.</p>
+        
+        <div class="specs">
+            <h3>Технические характеристики (Hornet R/T PHEV)</h3>
+            <ul>
+                <li>Двигатель: 1.3-литровый турбированный бензиновый + электромотор</li>
+                <li>Суммарная мощность: 285 лошадиных сил</li>
+                <li>Электрический запас хода: до 50 километров</li>
+                <li>Трансмиссия: 6-ступенчатая автоматическая</li>
+                <li>Привод: полный (режим Powerflow)</li>
+                <li>Разгон 0-100 км/ч: 5.6 секунды</li>
+            </ul>
+        </div>
+
+        <p>Hornet отличается динамичным и современным дизайном, характерным для бренда Dodge. Автомобиль оснащается мультимедийной системой Uconnect с диагональю 10.25 дюйма, цифровой приборной панелью и набором систем активной безопасности, включая адаптивный круиз-контроль и систему удержания в полосе. Hornet R/T предлагает несколько режимов движения, включая полностью электрический режим, что позволяет снизить эксплуатационные расходы. Модель возрождает имя Hornet, которое ранее использовалось Dodge в 1970-х годах, и открывает новую главу в истории бренда.</p>
+
+        <a href="dodge.html" class="back-link">← Вернуться на главную страницу</a>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Dodge</p>
+</footer>
+
+<script>
+    var currentPage = window.location.pathname.split('/').pop();
+
+    if (currentPage === '') {
+        currentPage = 'dodge.html';
+    }
+
+    var links = document.querySelectorAll('.nav-link');
+
+    for (var i = 0; i < links.length; i++) {
+        var link = links[i];
+        var href = link.getAttribute('href');
+
+        if (href === currentPage) {
+            link.classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>
